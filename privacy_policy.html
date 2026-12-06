@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Finanz-Kompass</title>
+    <style>
+        :root {
+            --primary: #245347;
+            --on-primary: #ffffff;
+            --primary-container: #d3e7df;
+            --on-primary-container: #0e1f1a;
+            --secondary: #50625c;
+            --secondary-container: #e1f5ed;
+            --on-secondary-container: #23342e;
+            --tertiary: #6c3e37;
+            --tertiary-container: #ffedea;
+            --on-tertiary-container: #4d251e;
+            --surface: #f9faf7;
+            --on-surface: #1a1c1b;
+            --surface-card: #ffffff;
+            --surface-low: #f3f4f1;
+            --surface-high: #e7e8e6;
+            --on-surface-variant: #58605d;
+            --outline-variant: #e2e3e0;
+            --radius-sm: 6px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #a0d1c1;
+                --on-primary: #02382d;
+                --primary-container: #3d6b5e;
+                --on-primary-container: #b8e9d9;
+                --secondary: #b7cbc3;
+                --secondary-container: #3b4d47;
+                --on-secondary-container: #d7ebe3;
+                --tertiary: #f8b7ac;
+                --tertiary-container: #33201e;
+                --on-tertiary-container: #ffd5cf;
+                --surface: #111413;
+                --on-surface: #e2e3e0;
+                --surface-card: #1a1c1b;
+                --surface-low: #232625;
+                --surface-high: #282a29;
+                --on-surface-variant: #c0c8c4;
+                --outline-variant: #404945;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            color: var(--on-surface);
+            max-width: 840px;
+            margin: 0 auto;
+            padding: 20px 16px 36px;
+            background-color: var(--surface);
+        }
+
+        .container {
+            background-color: var(--surface-card);
+            padding: 32px 36px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--outline-variant);
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 24px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid var(--outline-variant);
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            font-size: 16px;
+            letter-spacing: -0.2px;
+            color: var(--on-surface);
+        }
+
+        .brand-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: var(--radius-full);
+            background-color: var(--primary-container);
+            color: var(--on-primary-container);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            padding: 3px;
+            border-radius: var(--radius-full);
+            background-color: var(--surface-low);
+            border: 1px solid var(--outline-variant);
+            gap: 2px;
+            font-size: 13.5px;
+        }
+
+        .lang-switch a,
+        .lang-switch span {
+            padding: 5px 14px;
+            border-radius: var(--radius-full);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .lang-switch span.active {
+            background-color: var(--primary);
+            color: var(--on-primary);
+        }
+
+        .lang-switch a {
+            color: var(--on-surface-variant);
+        }
+
+        .lang-switch a:hover {
+            color: var(--on-surface);
+            background-color: var(--surface-high);
+        }
+
+        .page-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: var(--radius-full);
+            background-color: var(--secondary-container);
+            color: var(--on-secondary-container);
+            font-size: 12.5px;
+            font-weight: 600;
+            letter-spacing: 0.2px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: var(--on-surface);
+            margin: 0 0 8px 0;
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            line-height: 1.25;
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            font-size: 19px;
+            font-weight: 600;
+            letter-spacing: -0.25px;
+        }
+
+        h3 {
+            color: var(--on-surface);
+            margin-top: 20px;
+            margin-bottom: 8px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        p,
+        li {
+            font-size: 15.5px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        a {
+            color: var(--primary);
+            text-underline-offset: 3px;
+        }
+
+        .meta {
+            color: var(--on-surface-variant);
+            font-size: 13.5px;
+            margin: 0 0 22px 0;
+        }
+
+        .address {
+            font-style: normal;
+            background: var(--surface-low);
+            padding: 16px 20px;
+            border-radius: var(--radius-md);
+            display: inline-block;
+            border: 1px solid var(--outline-variant);
+            border-left: 4px solid var(--primary);
+        }
+
+        .callout {
+            background: var(--tertiary-container);
+            color: var(--on-tertiary-container);
+            border: 1px solid var(--outline-variant);
+            border-left: 4px solid var(--tertiary);
+            padding: 14px 18px;
+            border-radius: var(--radius-md);
+            margin: 16px 0;
+            font-size: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 14px 0 20px 0;
+            font-size: 14.5px;
+            border: 1px solid var(--outline-variant);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+        }
+
+        th,
+        td {
+            text-align: left;
+            padding: 11px 14px;
+            border-bottom: 1px solid var(--outline-variant);
+            vertical-align: top;
+        }
+
+        th {
+            background-color: var(--surface-low);
+            color: var(--on-surface);
+            font-weight: 600;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            background-color: var(--surface-low);
+            color: var(--on-surface);
+            padding: 2px 6px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--outline-variant);
+        }
+
+        .footer {
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid var(--outline-variant);
+            font-size: 13px;
+            color: var(--on-surface-variant);
+            text-align: center;
+        }
+
+        .footer-nav {
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .footer-nav a {
+            color: var(--on-surface-variant);
+            text-decoration: none;
+            padding: 5px 12px;
+            border-radius: var(--radius-full);
+            background-color: var(--surface-low);
+            border: 1px solid var(--outline-variant);
+            font-weight: 500;
+        }
+
+        .footer-nav a:hover,
+        .footer-nav a[aria-current="page"] {
+            color: var(--on-primary-container);
+            background-color: var(--primary-container);
+            border-color: transparent;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px 10px 24px;
+            }
+
+            .container {
+                padding: 22px 18px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            table,
+            thead,
+            tbody,
+            th,
+            td,
+            tr {
+                display: block;
+            }
+
+            table {
+                border: none;
+                border-radius: 0;
+            }
+
+            thead {
+                display: none;
+            }
+
+            tr {
+                margin-bottom: 12px;
+                border: 1px solid var(--outline-variant);
+                border-radius: var(--radius-md);
+                overflow: hidden;
+                background-color: var(--surface-card);
+            }
+
+            td {
+                border-bottom: 1px solid var(--outline-variant);
+            }
+
+            td:last-child {
+                border-bottom: none;
+            }
+
+            td::before {
+                content: attr(data-label) ": ";
+                font-weight: 600;
+                color: var(--primary);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="top-bar">
+            <div class="brand">
+                <span class="brand-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                    </svg>
+                </span>
+                <span>Finanz-Kompass</span>
+            </div>
+            <nav class="lang-switch" aria-label="Language selection">
+                <a href="datenschutzerklaerung.html" lang="de" hreflang="de">Deutsch</a>
+                <span class="active" aria-current="page">English</span>
+            </nav>
+        </header>
+
+        <main>
+            <div class="page-badge">Privacy</div>
+            <h1>Privacy Policy</h1>
+            <p class="meta"><strong>Last updated:</strong> December 6, 2026</p>
+
+            <p>
+                Protecting your personal data is very important to us. This Privacy Policy informs you in accordance
+                with the European General Data Protection Regulation (<strong>GDPR</strong> – in particular for users in
+                Germany and Austria) and the Swiss Federal Act on Data Protection (<strong>FADP / revDSG</strong>) about
+                how data is processed when using the <strong>Finanz-Kompass</strong> app and when visiting this
+                information page.
+            </p>
+
+            <h2>1. Data Controller</h2>
+            <p>The controller responsible for data processing under the GDPR and the Swiss FADP is:</p>
+            <address class="address">
+                Andreas Leinweber<br>
+                Unterlöchlistrasse 5<br>
+                6006 Lucerne (Luzern)<br>
+                Switzerland<br><br>
+                Email: <a href="mailto:finanz.kompass.2025@gmail.com">finanz.kompass.2025@gmail.com</a>
+            </address>
+
+            <h2>2. Core Principle: Local Data Storage (Privacy by Design)</h2>
+            <p>
+                <strong>Finanz-Kompass</strong> is built following the principles of "Privacy by Design" and data
+                minimization:
+            </p>
+            <ul>
+                <li>
+                    <strong>Local-only financial data:</strong> All data you enter in the app (such as income, expenses,
+                    categories, recurring payments, savings pots and savings goals, as well as app preferences like
+                    language and reminders) is stored exclusively locally in an SQLite database and local app settings
+                    on your device.
+                </li>
+                <li>
+                    <strong>No user account, no cloud sync:</strong> No registration is required. We do not operate our
+                    own servers to store your financial data, and Android Auto Backup is disabled for the app.
+                </li>
+                <li>
+                    <strong>No tracking and no advertising:</strong> The app contains no analytics or tracking tools, no
+                    crash-reporting SDKs, and no advertising networks.
+                </li>
+                <li>
+                    <strong>Bundled fonts:</strong> All fonts used in the app are bundled locally within the app and are
+                    not loaded from external servers.
+                </li>
+            </ul>
+
+            <h2>3. On-Device AI Features (One-Time Model Download)</h2>
+            <p>
+                The app offers AI-assisted features (such as automatic categorization of transaction titles and
+                personalized savings recommendations) powered by a language model executed locally on your device
+                (<code>gemma-4-E2B-it.litertlm</code>).
+            </p>
+            <ul>
+                <li>
+                    <strong>One-time, user-initiated download via Cloudflare R2:</strong> The download of the model file
+                    (approx. 2.4 GB) does not start automatically; it only begins when you explicitly trigger it in the
+                    app intro or in Settings. The file is downloaded from storage infrastructure provided by
+                    <strong>Cloudflare, Inc.</strong> (101 Townsend St, San Francisco, CA 94107, USA; service:
+                    Cloudflare R2). For technical reasons, this download transmits your IP address and standard HTTP
+                    connection metadata (such as timestamp, requested file, and user agent) to Cloudflare.
+                </li>
+                <li>
+                    <strong>100% local processing after download:</strong> Once downloaded, all AI inference runs
+                    <strong>exclusively locally on your device</strong>. Your financial data, transaction titles,
+                    amounts, or savings goals are never sent to Cloudflare, to us, or to any external AI provider.
+                </li>
+                <li>
+                    <strong>Legal basis:</strong> Art. 6(1)(a) GDPR (your consent by actively initiating the download),
+                    Art. 6(1)(b) GDPR (provision of the requested app feature), and Art. 6(1)(f) GDPR (legitimate
+                    interest in secure, reliable, and efficient delivery of large model files), as well as Art. 6 and
+                    Art. 31 Swiss FADP.
+                </li>
+                <li>
+                    <strong>Third-country transfer (USA):</strong> Cloudflare, Inc. is based in the USA and is certified
+                    under the <em>EU-U.S. Data Privacy Framework (DPF)</em> and the <em>Swiss-U.S. Data Privacy
+                        Framework</em>; EU Standard Contractual Clauses apply additionally. For more details, please see
+                    <a href="https://www.cloudflare.com/privacypolicy/" target="_blank"
+                        rel="noopener noreferrer">Cloudflare's Privacy Policy</a>.
+                </li>
+            </ul>
+
+            <h2>4. Manual Data Export and Import (Backup)</h2>
+            <p>
+                In the app settings, you can manually export a backup copy of your local database
+                (<code>FinanzKompass.db</code>) and re-import it whenever needed.
+            </p>
+            <div class="callout">
+                <strong>Important security notice:</strong> The exported backup file is <strong>unencrypted</strong>. If
+                you share this file via your operating system's share menu with a third-party service (e.g., email,
+                messenger, or cloud storage such as Google Drive or iCloud), you do so entirely on your own initiative.
+                Any further processing is governed by the privacy policy of the respective third-party provider.
+            </div>
+            <p>
+                <strong>Legal basis:</strong> Art. 6(1)(b) GDPR (execution of the backup feature requested by you).
+            </p>
+
+            <h2>5. App Permissions and Device Access</h2>
+            <p>
+                The app only requests technically necessary permissions and does <strong>not</strong> access contacts,
+                location (GPS), camera, microphone, SMS, or call logs.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Permission / Access</th>
+                        <th>Purpose in the App</th>
+                        <th>Legal Basis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Permission">Internet access (<code>INTERNET</code>)</td>
+                        <td data-label="Purpose">
+                            Exclusively for the one-time download of the local AI model (Cloudflare R2) and for opening
+                            this information page when you actively tap the link in Settings.
+                        </td>
+                        <td data-label="Legal basis">Art. 6(1)(b) &amp; (f) GDPR</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Permission">Notifications (<code>POST_NOTIFICATIONS</code>)</td>
+                        <td data-label="Purpose">
+                            Optional, purely locally generated weekly reminders to record your finances. Can be revoked
+                            at any time in your device settings.
+                        </td>
+                        <td data-label="Legal basis">Art. 6(1)(a) GDPR (consent)</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Permission">Exact alarms (<code>SCHEDULE_EXACT_ALARM</code>)</td>
+                        <td data-label="Purpose">
+                            Enables accurate scheduling of local weekly reminders on Android 12 and newer.
+                        </td>
+                        <td data-label="Legal basis">Art. 6(1)(a) / (b) GDPR</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Permission">
+                            Device boot / app update (<code>RECEIVE_BOOT_COMPLETED</code>,
+                            <code>MY_PACKAGE_REPLACED</code>)
+                        </td>
+                        <td data-label="Purpose">
+                            Ensures scheduled local reminders are automatically restored after a device restart or app
+                            update.
+                        </td>
+                        <td data-label="Legal basis">Art. 6(1)(b) GDPR</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Permission">Device time zone</td>
+                        <td data-label="Purpose">
+                            Read strictly locally so reminders are delivered at the correct local time. Never
+                            transmitted externally.
+                        </td>
+                        <td data-label="Legal basis">Art. 6(1)(b) GDPR</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Permission">File picker &amp; sharing (Export/Import)</td>
+                        <td data-label="Purpose">
+                            Temporary, user-initiated access via the system file picker (Storage Access Framework /
+                            FileProvider) to export and import backup files. No broad storage access.
+                        </td>
+                        <td data-label="Legal basis">Art. 6(1)(b) GDPR</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>6. Purchase and Payment Processing via Google Play Store</h2>
+            <p>
+                Purchases and downloads of the app are processed via the <strong>Google Play Store</strong> (provider
+                for users in the EEA and Switzerland: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4,
+                Ireland; parent company: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA).
+            </p>
+            <ul>
+                <li>
+                    Google collects and processes the data necessary for purchase, billing, and app distribution as an
+                    independent data controller.
+                </li>
+                <li>
+                    We do not receive access to your credit card, bank, or other complete payment details.
+                </li>
+                <li>
+                    <strong>Legal basis:</strong> Art. 6(1)(b) GDPR (performance of a contract).
+                </li>
+                <li>
+                    <strong>Third-country transfer:</strong> Data may be transferred to Google LLC in the USA; Google is
+                    certified under the <em>EU-U.S. Data Privacy Framework</em> and the <em>Swiss-U.S. Data Privacy
+                        Framework</em>. Further details are available in
+                    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's
+                        Privacy Policy</a>.
+                </li>
+            </ul>
+
+            <h2>7. Hosting of This Information Page (GitHub Pages)</h2>
+            <p>
+                This website is hosted via <strong>GitHub Pages</strong> (GitHub, Inc., 88 Colin P Kelly Jr St, San
+                Francisco, CA 94107, USA; represented in the EEA by GitHub B.V., Prins Bernhardplein 200, 1097 JB
+                Amsterdam, Netherlands).
+            </p>
+            <ul>
+                <li>
+                    When you access this page, GitHub processes technically required server log data (in particular your
+                    IP address, date and time of access, requested page, and browser/operating system information) to
+                    deliver the page securely and reliably and to prevent abuse.
+                </li>
+                <li>
+                    This page does not use cookies, external web fonts, or tracking scripts.
+                </li>
+                <li>
+                    <strong>Legal basis:</strong> Art. 6(1)(f) GDPR (legitimate interest in securely and reliably
+                    providing legally required information) and Art. 6 and Art. 31 Swiss FADP.
+                </li>
+                <li>
+                    <strong>Third-country transfer:</strong> GitHub, Inc. is certified under the <em>EU-U.S. Data
+                        Privacy Framework</em> and the <em>Swiss-U.S. Data Privacy Framework</em>. More details can be
+                    found in the
+                    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+                        target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a>.
+                </li>
+            </ul>
+
+            <h2>8. Contacting Us by Email (Support)</h2>
+            <p>
+                If you contact us by email at
+                <a href="mailto:finanz.kompass.2025@gmail.com">finanz.kompass.2025@gmail.com</a>, we process the
+                information you provide (e.g., email address, name, and message content) solely to handle your inquiry.
+            </p>
+            <ul>
+                <li>
+                    <strong>Email provider:</strong> We use <strong>Google Gmail</strong> (Google Ireland Limited /
+                    Google LLC, USA; certified under the EU-U.S. and Swiss-U.S. Data Privacy Frameworks) to receive and
+                    reply to emails.
+                </li>
+                <li>
+                    <strong>Legal basis:</strong> Art. 6(1)(b) GDPR (performance of the user contract or pre-contractual
+                    inquiries) or Art. 6(1)(f) GDPR (legitimate interest in responding efficiently to support requests).
+                </li>
+                <li>
+                    <strong>Retention period:</strong> Your inquiry is deleted once it has been conclusively resolved
+                    and no statutory retention obligations (e.g., under commercial or tax law) prevent deletion.
+                </li>
+            </ul>
+
+            <h2>9. Data Retention Overview</h2>
+            <ul>
+                <li>
+                    <strong>Local app data:</strong> Remains on your device until you delete individual entries, clear
+                    the app's data in your device settings, or uninstall the app.
+                </li>
+                <li>
+                    <strong>Exported backup files:</strong> Remain completely under your own control and are managed or
+                    deleted by you.
+                </li>
+                <li>
+                    <strong>Email support inquiries:</strong> Deleted after final resolution unless statutory retention
+                    periods apply.
+                </li>
+            </ul>
+
+            <h2>10. Your Rights as a Data Subject</h2>
+            <p>
+                Under the GDPR (Germany and Austria) and the Swiss FADP, to the extent we process your personal data (in
+                particular in connection with email support inquiries), you have the following rights:
+            </p>
+            <ul>
+                <li><strong>Right of access</strong> to the data stored about you (Art. 15 GDPR / Art. 25 FADP)</li>
+                <li><strong>Right to rectification</strong> of inaccurate data (Art. 16 GDPR / Art. 32 FADP)</li>
+                <li><strong>Right to erasure</strong> ("right to be forgotten", Art. 17 GDPR / Art. 32 FADP)</li>
+                <li><strong>Right to restriction of processing</strong> (Art. 18 GDPR)</li>
+                <li><strong>Right to data portability / data delivery</strong> (Art. 20 GDPR / Art. 28 FADP)</li>
+                <li>
+                    <strong>Right to object</strong> to processing based on Art. 6(1)(f) GDPR (legitimate interests,
+                    Art. 21 GDPR)
+                </li>
+                <li>
+                    <strong>Right to withdraw consent</strong> at any time with effect for the future (Art. 7(3) GDPR),
+                    e.g., by disabling notification permissions in your device settings
+                </li>
+            </ul>
+            <p>
+                <em>Note regarding local app data:</em> Because your financial data entered in the app is stored
+                exclusively locally on your device, we have no technical access to it and cannot view or delete it on
+                your behalf. You can edit, export, or permanently delete your data yourself at any time in the app or by
+                uninstalling it.
+            </p>
+
+            <h3>Right to Lodge a Complaint with a Supervisory Authority</h3>
+            <p>
+                Without prejudice to any other administrative or judicial remedy, you have the right to lodge a
+                complaint with a data protection supervisory authority (Art. 77 GDPR / Swiss FADP), in particular:
+            </p>
+            <ul>
+                <li>
+                    <strong>Germany:</strong> The competent state data protection authority of your federal state
+                    (<a href="https://www.bfdi.bund.de/DE/Service/Anschriften/Laender/Laender-node.html" target="_blank"
+                        rel="noopener noreferrer">Directory at BfDI</a>)
+                </li>
+                <li>
+                    <strong>Austria:</strong> Austrian Data Protection Authority (DSB), Barichgasse 40–42, 1030 Vienna
+                    (<a href="https://www.dsb.gv.at" target="_blank" rel="noopener noreferrer">www.dsb.gv.at</a>)
+                </li>
+                <li>
+                    <strong>Switzerland:</strong> Federal Data Protection and Information Commissioner (FDPIC / EDÖB),
+                    Feldeggweg 1, 3003 Bern
+                    (<a href="https://www.edoeb.admin.ch" target="_blank"
+                        rel="noopener noreferrer">www.edoeb.admin.ch</a>)
+                </li>
+            </ul>
+
+            <h2>11. Changes to This Privacy Policy</h2>
+            <p>
+                We reserve the right to update this Privacy Policy so that it always complies with current legal
+                requirements or reflects changes to our app's features. The version published at the time of your visit
+                applies.
+            </p>
+        </main>
+
+        <footer class="footer">
+            <nav class="footer-nav" aria-label="Legal pages">
+                <a href="privacy_policy.html" aria-current="page">Privacy Policy</a>
+                <a href="terms_of_use.html">Terms of Use</a>
+                <a href="legal_notice.html">Legal Notice</a>
+            </nav>
+            &copy; 2026 Andreas Leinweber &middot; Finanz-Kompass
+        </footer>
+    </div>
+</body>
+
+</html>

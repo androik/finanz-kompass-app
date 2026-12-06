@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutzungsbedingungen | Finanz-Kompass</title>
+    <style>
+        :root {
+            --primary: #245347;
+            --on-primary: #ffffff;
+            --primary-container: #d3e7df;
+            --on-primary-container: #0e1f1a;
+            --secondary: #50625c;
+            --secondary-container: #e1f5ed;
+            --on-secondary-container: #23342e;
+            --tertiary: #6c3e37;
+            --tertiary-container: #ffedea;
+            --on-tertiary-container: #4d251e;
+            --surface: #f9faf7;
+            --on-surface: #1a1c1b;
+            --surface-card: #ffffff;
+            --surface-low: #f3f4f1;
+            --surface-high: #e7e8e6;
+            --on-surface-variant: #58605d;
+            --outline-variant: #e2e3e0;
+            --radius-sm: 6px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #a0d1c1;
+                --on-primary: #02382d;
+                --primary-container: #3d6b5e;
+                --on-primary-container: #b8e9d9;
+                --secondary: #b7cbc3;
+                --secondary-container: #3b4d47;
+                --on-secondary-container: #d7ebe3;
+                --tertiary: #f8b7ac;
+                --tertiary-container: #33201e;
+                --on-tertiary-container: #ffd5cf;
+                --surface: #111413;
+                --on-surface: #e2e3e0;
+                --surface-card: #1a1c1b;
+                --surface-low: #232625;
+                --surface-high: #282a29;
+                --on-surface-variant: #c0c8c4;
+                --outline-variant: #404945;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            color: var(--on-surface);
+            max-width: 840px;
+            margin: 0 auto;
+            padding: 20px 16px 36px;
+            background-color: var(--surface);
+        }
+
+        .container {
+            background-color: var(--surface-card);
+            padding: 32px 36px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--outline-variant);
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 24px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid var(--outline-variant);
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            font-size: 16px;
+            letter-spacing: -0.2px;
+            color: var(--on-surface);
+        }
+
+        .brand-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: var(--radius-full);
+            background-color: var(--primary-container);
+            color: var(--on-primary-container);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            padding: 3px;
+            border-radius: var(--radius-full);
+            background-color: var(--surface-low);
+            border: 1px solid var(--outline-variant);
+            gap: 2px;
+            font-size: 13.5px;
+        }
+
+        .lang-switch a,
+        .lang-switch span {
+            padding: 5px 14px;
+            border-radius: var(--radius-full);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .lang-switch span.active {
+            background-color: var(--primary);
+            color: var(--on-primary);
+        }
+
+        .lang-switch a {
+            color: var(--on-surface-variant);
+        }
+
+        .lang-switch a:hover {
+            color: var(--on-surface);
+            background-color: var(--surface-high);
+        }
+
+        .page-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: var(--radius-full);
+            background-color: var(--secondary-container);
+            color: var(--on-secondary-container);
+            font-size: 12.5px;
+            font-weight: 600;
+            letter-spacing: 0.2px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: var(--on-surface);
+            margin: 0 0 8px 0;
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            line-height: 1.25;
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-top: 32px;
+            margin-bottom: 10px;
+            font-size: 19px;
+            font-weight: 600;
+            letter-spacing: -0.25px;
+        }
+
+        p,
+        li {
+            font-size: 15.5px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        a {
+            color: var(--primary);
+            text-underline-offset: 3px;
+        }
+
+        .meta {
+            color: var(--on-surface-variant);
+            font-size: 13.5px;
+            margin: 0 0 22px 0;
+        }
+
+        .callout {
+            background: var(--tertiary-container);
+            color: var(--on-tertiary-container);
+            border: 1px solid var(--outline-variant);
+            border-left: 4px solid var(--tertiary);
+            padding: 14px 18px;
+            border-radius: var(--radius-md);
+            margin: 16px 0;
+            font-size: 15px;
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            background-color: var(--surface-low);
+            color: var(--on-surface);
+            padding: 2px 6px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--outline-variant);
+        }
+
+        .footer {
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid var(--outline-variant);
+            font-size: 13px;
+            color: var(--on-surface-variant);
+            text-align: center;
+        }
+
+        .footer-nav {
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .footer-nav a {
+            color: var(--on-surface-variant);
+            text-decoration: none;
+            padding: 5px 12px;
+            border-radius: var(--radius-full);
+            background-color: var(--surface-low);
+            border: 1px solid var(--outline-variant);
+            font-weight: 500;
+        }
+
+        .footer-nav a:hover,
+        .footer-nav a[aria-current="page"] {
+            color: var(--on-primary-container);
+            background-color: var(--primary-container);
+            border-color: transparent;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px 10px 24px;
+            }
+
+            .container {
+                padding: 22px 18px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="top-bar">
+            <div class="brand">
+                <span class="brand-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                    </svg>
+                </span>
+                <span>Finanz-Kompass</span>
+            </div>
+            <nav class="lang-switch" aria-label="Sprachauswahl">
+                <span class="active" aria-current="page">Deutsch</span>
+                <a href="terms_of_use.html" lang="en" hreflang="en">English</a>
+            </nav>
+        </header>
+
+        <main>
+            <div class="page-badge">Bedingungen</div>
+            <h1>Nutzungsbedingungen</h1>
+            <p class="meta"><strong>Zuletzt aktualisiert:</strong> 6. Dezember 2026</p>
+
+            <p>
+                Diese Nutzungsbedingungen gelten für die Nutzung der mobilen Anwendung <strong>Finanz-Kompass</strong>,
+                bereitgestellt von Andreas Leinweber, Unterlöchlistrasse 5, 6006 Luzern, Schweiz (nachfolgend
+                „Anbieter“).
+            </p>
+
+            <h2>1. Gegenstand der App &amp; Nutzungsrecht</h2>
+            <p>
+                <strong>Finanz-Kompass</strong> ist eine Anwendung zur persönlichen Erfassung und Planung von Einnahmen,
+                Ausgaben, Fixkosten, Ersparnissen und Sparzielen. Mit dem Erwerb über den Google Play Store räumt der
+                Anbieter Ihnen ein einfaches, nicht übertragbares, nicht unterlizenzierbares Recht ein, die App für
+                eigene private Zwecke im Rahmen der geltenden Store-Bedingungen zu nutzen.
+            </p>
+
+            <h2>2. Lokale Datenspeicherung &amp; Eigenverantwortung für Backups</h2>
+            <div class="callout">
+                <strong>Wichtiger Hinweis zu Datensicherungen:</strong> Alle von Ihnen eingegebenen Finanzdaten werden
+                ausschließlich lokal auf Ihrem Endgerät gespeichert. Es erfolgt keine automatische Cloud-Synchronisation
+                durch den Anbieter, und die automatische Android-Cloud-Sicherung ist deaktiviert.
+            </div>
+            <ul>
+                <li>
+                    <strong>Pflicht zur eigenen Datensicherung:</strong> Sie sind selbst dafür verantwortlich, in
+                    regelmäßigen Abständen Sicherheitskopien Ihrer Daten mithilfe der integrierten Export-Funktion
+                    (Einstellungen &rarr; Daten exportieren) anzufertigen und sicher aufzubewahren.
+                </li>
+                <li>
+                    <strong>Verlustrisiken:</strong> Bei Geräteverlust, Gerätedefekt, Zurücksetzen auf
+                    Werkseinstellungen, Deinstallation der App oder beim Überschreiben durch einen fehlerhaften Import
+                    können nicht gesicherte lokale Daten unwiederbringlich verloren gehen. Der Anbieter kann lokal
+                    gespeicherte Daten technisch nicht wiederherstellen.
+                </li>
+                <li>
+                    <strong>Schutz exportierter Dateien:</strong> Die exportierte Sicherungsdatei
+                    (<code>FinanzKompass.db</code>) ist unverschlüsselt. Sie tragen die Verantwortung für eine sichere
+                    Aufbewahrung und den Schutz vor unbefugtem Zugriff Dritter.
+                </li>
+            </ul>
+
+            <h2>3. KI-Funktionen &amp; keine Finanz-, Steuer- oder Rechtsberatung</h2>
+            <p>
+                Die App enthält optionale, lokal auf Ihrem Gerät laufende KI-Funktionen (z. B. automatische
+                Kategorisierung von Buchungen sowie Berechnung und Formulierung von Sparempfehlungen).
+            </p>
+            <ul>
+                <li>
+                    <strong>Keine Beratung:</strong> Sämtliche Auswertungen, Statistiken, Prognosen und KI-generierten
+                    Empfehlungen der App dienen ausschließlich der persönlichen Übersicht und Information. Sie stellen
+                    <strong>keine Finanz-, Anlage-, Vermögens-, Steuer- oder Rechtsberatung</strong> dar.
+                </li>
+                <li>
+                    <strong>Mögliche Ungenauigkeiten:</strong> KI-Modelle können ungenaue, unvollständige oder
+                    fehlerhafte Kategorisierungen oder Empfehlungen erzeugen. Bitte prüfen Sie sämtliche Beträge,
+                    Kategorien und Sparpläne stets eigenverantwortlich, bevor Sie finanzielle Entscheidungen treffen.
+                </li>
+                <li>
+                    <strong>Optionaler Modell-Download:</strong> Der einmalige Download des lokalen KI-Modells (ca.
+                    2,4 GB) erfolgt nur auf Ihre ausdrückliche Auslösung hin. Für die Nutzung im WLAN bzw. etwaige
+                    Mobilfunkkosten Ihres Tarifs sind Sie selbst verantwortlich. Die App ist auch ohne installiertes
+                    KI-Modell nutzbar.
+                </li>
+            </ul>
+
+            <h2>4. Haftungsbeschränkung</h2>
+            <p>
+                Für Schäden aus der Nutzung der App haftet der Anbieter – gleich aus welchem Rechtsgrund – wie folgt:
+            </p>
+            <ul>
+                <li>
+                    <strong>Unbeschränkte Haftung:</strong> Der Anbieter haftet unbeschränkt bei Vorsatz und grober
+                    Fahrlässigkeit, bei schuldhafter Verletzung von Leben, Körper oder Gesundheit sowie im Rahmen
+                    zwingender gesetzlicher Haftungstatbestände (insbesondere nach dem Produkthaftungsgesetz) oder bei
+                    Übernahme einer ausdrücklichen Garantie.
+                </li>
+                <li>
+                    <strong>Leichte Fahrlässigkeit:</strong> Bei leicht fahrlässiger Verletzung wesentlicher
+                    Vertragspflichten (Pflichten, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt
+                    erst ermöglicht und auf deren Einhaltung Sie regelmäßig vertrauen dürfen) ist die Haftung auf den
+                    bei Vertragsschluss vorhersehbaren, vertragstypischen Schaden begrenzt. Im Übrigen ist eine Haftung
+                    für leichte Fahrlässigkeit ausgeschlossen, soweit dies nach dem anwendbaren Recht (insbesondere
+                    deutschem BGB, österreichischem ABGB/KSchG und schweizerischem OR) zulässig ist.
+                </li>
+                <li>
+                    <strong>Datenverlust:</strong> Soweit ein Datenverlust auf leichter Fahrlässigkeit des Anbieters
+                    beruht, ist die Haftung auf den typischen Wiederherstellungsaufwand begrenzt, der bei regelmäßiger
+                    und gefahrentsprechender Anfertigung von Sicherheitskopien durch den Nutzer (vgl. Abschnitt 2)
+                    eingetreten wäre.
+                </li>
+            </ul>
+
+            <h2>5. Gesetzliche Gewährleistung &amp; Aktualisierungen</h2>
+            <p>
+                Zwingende gesetzliche Gewährleistungs- und Verbraucherrechte – insbesondere die gesetzlichen Regelungen
+                für digitale Produkte (z. B. §§ 327 ff. BGB in Deutschland, Verbrauchergewährleistungsgesetz [VGG] in
+                Österreich sowie die Bestimmungen des schweizerischen OR) – bleiben von diesen Nutzungsbedingungen
+                unberührt.
+            </p>
+
+            <h2>6. Datenschutz</h2>
+            <p>
+                Informationen zur Verarbeitung von Daten im Zusammenhang mit der App und dieser Webseite finden Sie in
+                unserer <a href="datenschutzerklaerung.html">Datenschutzerklärung</a>.
+            </p>
+
+            <h2>7. Anwendbares Recht &amp; Salvatorische Klausel</h2>
+            <ul>
+                <li>
+                    Es gilt das Recht der Schweizerischen Eidgenossenschaft unter Ausschluss des UN-Kaufrechts (CISG).
+                    Sind Sie Verbraucher mit gewöhnlichem Aufenthalt in einem Mitgliedstaat der Europäischen Union
+                    (insbesondere Deutschland oder Österreich), bleiben die zwingenden Verbraucherschutzvorschriften
+                    Ihres Aufenthaltsstaates hiervon unberührt.
+                </li>
+                <li>
+                    Sollten einzelne Bestimmungen dieser Nutzungsbedingungen ganz oder teilweise unwirksam sein oder
+                    werden, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.
+                </li>
+            </ul>
+        </main>
+
+        <footer class="footer">
+            <nav class="footer-nav" aria-label="Rechtliche Seiten">
+                <a href="datenschutzerklaerung.html">Datenschutzerklärung</a>
+                <a href="nutzungsbedingungen.html" aria-current="page">Nutzungsbedingungen</a>
+                <a href="impressum.html">Impressum</a>
+            </nav>
+            &copy; 2026 Andreas Leinweber &middot; Finanz-Kompass
+        </footer>
+    </div>
+</body>
+
+</html>
