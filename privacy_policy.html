@@ -372,7 +372,7 @@
         <main>
             <div class="page-badge">Privacy</div>
             <h1>Privacy Policy</h1>
-            <p class="meta"><strong>Last updated:</strong> December 6, 2026</p>
+            <p class="meta"><strong>Last updated:</strong> December 26, 2026</p>
 
             <p>
                 Protecting your personal data is very important to us. This Privacy Policy informs you in accordance
@@ -401,7 +401,8 @@
                 <li>
                     <strong>Local-only financial data:</strong> All data you enter in the app (such as income, expenses,
                     categories, recurring payments, savings pots and savings goals, as well as app preferences like
-                    language and reminders) is stored exclusively locally in an SQLite database and local app settings
+                    language, reminders, monthly free-quota counters, and the local unlock status of
+                    <em>Finanz-Kompass Plus</em>) is stored exclusively locally in an SQLite database and local app data
                     on your device.
                 </li>
                 <li>
@@ -470,8 +471,8 @@
 
             <h2>5. App Permissions and Device Access</h2>
             <p>
-                The app only requests technically necessary permissions and does <strong>not</strong> access contacts,
-                location (GPS), camera, microphone, SMS, or call logs.
+                The app only requests the permissions technically required for the features you choose to use and does
+                <strong>not</strong> access contacts, location (GPS), SMS, or call logs.
             </p>
 
             <table>
@@ -486,10 +487,37 @@
                     <tr>
                         <td data-label="Permission">Internet access (<code>INTERNET</code>)</td>
                         <td data-label="Purpose">
-                            Exclusively for the one-time download of the local AI model (Cloudflare R2) and for opening
-                            this information page when you actively tap the link in Settings.
+                            For the optional one-time download of the local AI model (Cloudflare R2), for querying the
+                            price, purchasing, and restoring the optional one-time purchase
+                            <em>Finanz-Kompass Plus</em> via Google Play Billing, and for opening this information page
+                            when you actively tap the link in Settings.
                         </td>
                         <td data-label="Legal basis">Art. 6(1)(b) &amp; (f) GDPR</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Permission">In-app purchases (<code>com.android.vending.BILLING</code>)</td>
+                        <td data-label="Purpose">
+                            Processing and restoring the optional one-time in-app purchase
+                            <em>Finanz-Kompass Plus</em> via Google Play Billing.
+                        </td>
+                        <td data-label="Legal basis">Art. 6(1)(b) GDPR</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Permission">Camera (<code>CAMERA</code>)</td>
+                        <td data-label="Purpose">
+                            Optional for QR-bill and receipt scanning. Captured images and QR payloads are processed
+                            exclusively locally on your device and are never uploaded to servers.
+                        </td>
+                        <td data-label="Legal basis">Art. 6(1)(a) &amp; (b) GDPR</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Permission">Microphone (<code>RECORD_AUDIO</code>)</td>
+                        <td data-label="Purpose">
+                            Optional for voice entry of new transactions. Speech recognition is handled via your
+                            operating system's speech service; Finanz-Kompass itself does not store any audio
+                            recordings.
+                        </td>
+                        <td data-label="Legal basis">Art. 6(1)(a) &amp; (b) GDPR</td>
                     </tr>
                     <tr>
                         <td data-label="Permission">Notifications (<code>POST_NOTIFICATIONS</code>)</td>
@@ -526,32 +554,41 @@
                         <td data-label="Legal basis">Art. 6(1)(b) GDPR</td>
                     </tr>
                     <tr>
-                        <td data-label="Permission">File picker &amp; sharing (Export/Import)</td>
+                        <td data-label="Permission">File picker &amp; sharing (Export/Import / Receipt image)</td>
                         <td data-label="Purpose">
                             Temporary, user-initiated access via the system file picker (Storage Access Framework /
-                            FileProvider) to export and import backup files. No broad storage access.
+                            FileProvider) to export and import backup files or pick a receipt photo from your gallery.
+                            No broad storage access.
                         </td>
                         <td data-label="Legal basis">Art. 6(1)(b) GDPR</td>
                     </tr>
                 </tbody>
             </table>
 
-            <h2>6. Purchase and Payment Processing via Google Play Store</h2>
+            <h2>6. Optional In-App Purchases &amp; Payment Processing via Google Play Billing</h2>
             <p>
-                Purchases and downloads of the app are processed via the <strong>Google Play Store</strong> (provider
-                for users in the EEA and Switzerland: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4,
-                Ireland; parent company: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA).
+                App downloads and the optional one-time in-app purchase <strong>Finanz-Kompass Plus</strong> (one-time
+                purchase, no subscription) are processed exclusively via the
+                <strong>Google Play Store / Google Play Billing</strong> (provider for users in the EEA and
+                Switzerland: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland; parent company:
+                Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA).
             </p>
             <ul>
                 <li>
-                    Google collects and processes the data necessary for purchase, billing, and app distribution as an
-                    independent data controller.
+                    <strong>No payment data stored by Finanz-Kompass:</strong> Google collects and processes the data
+                    necessary for purchase, billing, fraud prevention, and purchase restoration as an independent data
+                    controller. <strong>Finanz-Kompass itself does not collect, receive, or store any payment, credit
+                    card, bank, or Google account data</strong> and does not operate its own account or license server.
                 </li>
                 <li>
-                    We do not receive access to your credit card, bank, or other complete payment details.
+                    <strong>Local unlock status &amp; restoration:</strong> After a successful purchase, the app stores
+                    only a local unlock flag (active / inactive) on your device so <em>Finanz-Kompass Plus</em>
+                    continues to work completely offline (e.g., in airplane mode). Upon reinstallation or switching
+                    devices, the app queries Google Play Billing to restore your one-time purchase.
                 </li>
                 <li>
-                    <strong>Legal basis:</strong> Art. 6(1)(b) GDPR (performance of a contract).
+                    <strong>Legal basis:</strong> Art. 6(1)(b) GDPR (performance of a contract) and Art. 6 and Art. 31
+                    Swiss FADP.
                 </li>
                 <li>
                     <strong>Third-country transfer:</strong> Data may be transferred to Google LLC in the USA; Google is
