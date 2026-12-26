@@ -372,7 +372,7 @@
         <main>
             <div class="page-badge">Datenschutz</div>
             <h1>Datenschutzerklärung</h1>
-            <p class="meta"><strong>Zuletzt aktualisiert:</strong> 6. Dezember 2026</p>
+            <p class="meta"><strong>Zuletzt aktualisiert:</strong> 26. Dezember 2026</p>
 
             <p>
                 Der Schutz Ihrer persönlichen Daten ist uns ein wichtiges Anliegen. Mit dieser Datenschutzerklärung
@@ -401,8 +401,9 @@
                 <li>
                     <strong>Ausschließlich lokale Finanzdaten:</strong> Sämtliche Daten, die Sie in der App erfassen
                     (z. B. Einnahmen, Ausgaben, Kategorien, Daueraufträge/wiederkehrende Zahlungen, Spartöpfe und
-                    Sparziele sowie App-Einstellungen wie Sprache und Erinnerungen), werden ausschließlich lokal in
-                    einer SQLite-Datenbank und in den lokalen App-Einstellungen auf Ihrem Endgerät gespeichert.
+                    Sparziele sowie App-Einstellungen wie Sprache, Erinnerungen, monatliche Freikontingent-Zähler und
+                    der lokale Freischaltstatus von <em>Finanz-Kompass Plus</em>), werden ausschließlich lokal in einer
+                    SQLite-Datenbank und in den lokalen App-Daten auf Ihrem Endgerät gespeichert.
                 </li>
                 <li>
                     <strong>Kein Benutzerkonto, keine Cloud-Synchronisation:</strong> Es ist keine Registrierung
@@ -476,8 +477,9 @@
 
             <h2>5. App-Berechtigungen und Gerätezugriffe</h2>
             <p>
-                Die App fordert ausschließlich die technisch erforderlichen Berechtigungen an und greift
-                <strong>nicht</strong> auf Kontakte, Standortdaten (GPS), Kamera, Mikrofon, SMS oder Anruflisten zu.
+                Die App fordert ausschließlich die für die jeweils genutzten Funktionen technisch erforderlichen
+                Berechtigungen an und greift <strong>nicht</strong> auf Kontakte, Standortdaten (GPS), SMS oder
+                Anruflisten zu.
             </p>
 
             <table>
@@ -492,11 +494,37 @@
                     <tr>
                         <td data-label="Berechtigung">Internetzugriff (<code>INTERNET</code>)</td>
                         <td data-label="Zweck">
-                            Ausschließlich für den einmaligen Download des lokalen KI-Modells (Cloudflare R2) sowie zum
-                            Öffnen dieser Informationsseite, wenn Sie den entsprechenden Link in den Einstellungen
-                            antippen.
+                            Für den optionalen einmaligen Download des lokalen KI-Modells (Cloudflare R2), für
+                            Preisabfrage, Kaufabwicklung und Kaufwiederherstellung des optionalen Einmalkaufs
+                            <em>Finanz-Kompass Plus</em> über Google Play Billing sowie zum Öffnen dieser
+                            Informationsseite, wenn Sie den Link in den Einstellungen antippen.
                         </td>
                         <td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. b &amp; lit. f DSGVO</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Berechtigung">In-App-Käufe (<code>com.android.vending.BILLING</code>)</td>
+                        <td data-label="Zweck">
+                            Abwicklung und Wiederherstellung des optionalen einmaligen In-App-Kaufs
+                            <em>Finanz-Kompass Plus</em> über Google Play Billing.
+                        </td>
+                        <td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. b DSGVO</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Berechtigung">Kamera (<code>CAMERA</code>)</td>
+                        <td data-label="Zweck">
+                            Optional für den QR-Einzahlungsschein- und Beleg-Scan. Aufgenommene Bilder bzw. QR-Daten
+                            werden ausschließlich lokal auf Ihrem Gerät ausgewertet und nicht an Server übertragen.
+                        </td>
+                        <td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. a &amp; lit. b DSGVO</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Berechtigung">Mikrofon (<code>RECORD_AUDIO</code>)</td>
+                        <td data-label="Zweck">
+                            Optional für die Spracheingabe neuer Buchungen. Die Spracherkennung erfolgt über den
+                            Spracherkennungsdienst Ihres Betriebssystems; Finanz-Kompass selbst speichert keine
+                            Audioaufnahmen.
+                        </td>
+                        <td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. a &amp; lit. b DSGVO</td>
                     </tr>
                     <tr>
                         <td data-label="Berechtigung">Benachrichtigungen (<code>POST_NOTIFICATIONS</code>)</td>
@@ -534,34 +562,43 @@
                         <td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. b DSGVO</td>
                     </tr>
                     <tr>
-                        <td data-label="Berechtigung">Dateiauswahl &amp; Teilen (Export/Import)</td>
+                        <td data-label="Berechtigung">Dateiauswahl &amp; Teilen (Export/Import / Belegfoto)</td>
                         <td data-label="Zweck">
                             Temporärer, nutzerinitiierter Zugriff über den System-Dateidialog (Storage Access Framework
-                            / FileProvider) zum Exportieren und Importieren von Backup-Dateien. Kein allgemeiner
-                            Speicherzugriff.
+                            / FileProvider) zum Exportieren und Importieren von Backup-Dateien sowie zur Auswahl eines
+                            Belegfotos aus der Galerie. Kein allgemeiner Speicherzugriff.
                         </td>
                         <td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. b DSGVO</td>
                     </tr>
                 </tbody>
             </table>
 
-            <h2>6. Kauf- und Zahlungsabwicklung via Google Play Store</h2>
+            <h2>6. Optionale In-App-Käufe &amp; Zahlungsabwicklung via Google Play Billing</h2>
             <p>
-                Der Erwerb und die Installation der App erfolgen über den <strong>Google Play Store</strong> (Anbieter
-                für Nutzer im EWR und in der Schweiz: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4,
-                Irland; Muttergesellschaft: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA).
+                Die Installation der App sowie der optionale einmalige In-App-Kauf
+                <strong>Finanz-Kompass Plus</strong> (Einmalkauf, kein Abonnement) werden ausschließlich über den
+                <strong>Google Play Store / Google Play Billing</strong> abgewickelt (Anbieter für Nutzer im EWR und
+                in der Schweiz: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland;
+                Muttergesellschaft: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA).
             </p>
             <ul>
                 <li>
-                    Google erhebt und verarbeitet die für den Kauf, die Abrechnung und die Bereitstellung der App
-                    erforderlichen Daten in eigener datenschutzrechtlicher Verantwortlichkeit.
+                    <strong>Keine Zahlungsdaten bei Finanz-Kompass:</strong> Google erhebt und verarbeitet die für
+                    Kauf, Abrechnung, Betrugsprävention und Kaufwiederherstellung erforderlichen Daten in eigener
+                    datenschutzrechtlicher Verantwortlichkeit. <strong>Finanz-Kompass selbst erhebt, empfängt oder
+                    speichert keinerlei Zahlungs-, Kreditkarten-, Bank- oder Google-Kontodaten</strong> und betreibt
+                    keinen eigenen Account- oder Lizenzserver.
                 </li>
                 <li>
-                    Wir erhalten keinen Zugriff auf Ihre Kreditkarten-, Bank- oder sonstigen vollständigen
-                    Zahlungsdaten.
+                    <strong>Lokaler Freischaltstatus &amp; Wiederherstellung:</strong> Nach erfolgreichem Kauf speichert
+                    die App lediglich den lokalen Freischaltstatus (aktiv / nicht aktiv) auf Ihrem Gerät, damit
+                    <em>Finanz-Kompass Plus</em> auch vollständig offline (z. B. im Flugmodus) funktioniert. Bei einer
+                    Neuinstallation oder einem Gerätewechsel fragt die App den Kaufstatus über Google Play Billing ab,
+                    um den Einmalkauf erneut freizuschalten.
                 </li>
                 <li>
-                    <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).
+                    <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) bzw. Art. 6 und
+                    Art. 31 revDSG.
                 </li>
                 <li>
                     <strong>Drittlandübermittlung:</strong> Eine Übermittlung von Daten an die Google LLC in den USA ist
